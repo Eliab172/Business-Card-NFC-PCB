@@ -10,13 +10,12 @@ There are some Easter eggs all around but it is mostly connected to Silver Chari
 <img width="682" height="395" alt="Screenshot 2026-12-04 9 25 12 AM" src="https://github.com/user-attachments/assets/9e67a889-c073-4d5d-bfa4-22b544ff5648" />
 
 # PCB Design #
-<img width="848" height="489" alt="Screenshot 2026-12-04 2 10 21 PM" src="https://github.com/user-attachments/assets/c8e2f060-8d5e-4970-9d83-da1f358680c6" />
+<img width="980" height="511" alt="Screenshot 2026-12-06 3 13 19 PM" src="https://github.com/user-attachments/assets/3fc2d1ce-1321-4bed-bce0-fed2a829395b" />
 
 # PCB 2DImage #
 
 Front:
-
-<img width="817" height="465" alt="Screenshot 2026-12-04 2 11 14 PM" src="https://github.com/user-attachments/assets/07251b00-f69f-409c-87fa-2281f91bf870" />
+<img width="980" height="511" alt="Screenshot 2026-12-06 3 14 18 PM" src="https://github.com/user-attachments/assets/7c7e7969-940b-49fe-bd80-00df4e9ed36c" />
 
 Back: 
 
