@@ -20,7 +20,7 @@ Front:
 Back:
 <img width="1174" height="651" alt="Screenshot 2026-12-06 3 21 08 PM" src="https://github.com/user-attachments/assets/a1adb7e5-2612-42c5-b99f-77fbf3414539" />
 
-# Bill Of Material # 
+# Bill Of Material #  
 
 |ID Name	Designator|	Footprint|	Quantity|	Manufacturer Part|	Manufacturer Supplier|	Supplier Part | Price | 
 |-------------------|----------|---------|------------------|------------------------|----------------|--------| 
@@ -31,6 +31,7 @@ Back:
 |NT3H2111W0FHKH|U1|XQFN-8_L1.6-W1.6-P0.50-BL_NT3H2111W0FHKH|1|NT3H2111W0FHKH|NXP(恩智浦)|LCSC|C710403|0.561|
 |TOTAL: 67.17| 
 
+(The BOM on the README is simplified compare to the BOM.csv
 
 
 
