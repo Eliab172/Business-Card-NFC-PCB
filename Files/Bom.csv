@@ -1,4 +1,4 @@
-ID	Name, Designator, Footprint, Quantity, Manufacturer Part, Manufacturer, Supplier, Supplier Part, Price																		
+    ID	Name, Designator, Footprint, Quantity, Manufacturer Part, Manufacturer, Supplier, Supplier Part, Price																		
 	25X48MM_NFC_ANTENNA, 1,	25X48MM_NFC,	1,	,	,	,	,																	
 	220nF,	C1, C0603, 1, CL10B224KA8NNNC, SAMSUNG(三星), LCSC, C21120, 0.009															
 	SZYY0805W,	LED1, LED0805-R-RD_WHITE,	1,	SZYY0805W,	yongyu(永裕光电), LCSC, C434434, 0.018																		
