@@ -3,6 +3,6 @@ Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,D
 SZYY0805W,Part,1,0.018,0.018,https://www.lcsc.com/product-detail/C434434.html?globalKeyword=C434434&s_z=n_q_C434434,SZYY0805W,Grant,,LED1,LED0805-R-RD_WHITE,yongyu(永裕光电),LCSC,C434434
 47Ω,Part,1,0.002,0.002,https://www.lcsc.com/search?q=C23182&type=1&ref=editor,0603WAF470JT5E,Grant,,R1,R0603,UNI-ROYAL(厚声),LCSC,C23182
 NT3H2111W0FHKH,Part,1,0.561,0.561,https://www.lcsc.com/search?q=C710403&type=1&ref=editor,NT3H2111W0FHKH,Grant,,U1,XQFN-8_L1.6-W1.6-P0.50-BL_NT3H2111W0FHKH,NXP(恩智浦),LCSC,C710403
-Shipping,Shipping,1,15.15,15.15,,,Grant,,,,,,
+Shipping,Shipping,1,15.15,15.15,,,Grant,,,
 JLCPCB Merchandise Total,,,52.02,,,Grant,,,
 Total,,,,67.17,,,,,,,,,
