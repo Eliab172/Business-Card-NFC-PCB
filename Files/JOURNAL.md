@@ -3,7 +3,7 @@ Title: "Pcb Business Card "
 Github: "https://github.com/Eliab172/Business-Card-NFC-PCB"
 Description: "This is a small project for hack club  that is a PCB Business Card!"
 Created_at: "2026-12-02"
-Total_time: "6h 30m"
+Total_time: "7h"
 ---
 
 # December 2, 2026: Created Schematic and PCB Design
@@ -35,3 +35,12 @@ I am new to GitHub so I was having a hard time making the BOM actually readable.
 ![](https://fabricate.hackclub-assets.com/492ff09441d995841c23f4db5bec03ddea385faab34c2e53f63c0fc309a186b9/image-png/Screenshot%202026-12-06%2012.32.59%20PM.png)
 
 **Total time spent: 1h**
+
+# December 20, 2026: Chatted in Slack and Fixed Github
+<!-- fabricate:entry 7084 -->
+
+My project was returned because I did not have EasyEDA files on my repo. I was a little confused so I talked to my hack club leader who told me to chat with some people in Slack. They also were confused but then came to the finalized conversation of just moving my .json file to a separate folder on my repo. There where lots of people with difference time zones but this only took about 30 minutes.
+
+![](https://fabricate.hackclub-assets.com/518c6c8ee91c13ade05653668540df25b93323a0db154241cceef3c47847d77e/image-png/Screenshot%202026-12-20%2010.18.41%20AM.png)
+
+**Total time spent: 30m**
