@@ -15,9 +15,11 @@ There are some Easter eggs all around but it is mostly connected to Silver Chari
 # PCB 3DImage #
 
 Front:
+
 #<img width="1174" height="651" alt="Screenshot 2026-12-06 3 20 45 PM" src="https://github.com/user-attachments/assets/ba448ca1-2265-4e23-b6b8-bdb8bb82f3eb" /> 
 
 Back:
+
 <img width="1174" height="651" alt="Screenshot 2026-12-06 3 21 08 PM" src="https://github.com/user-attachments/assets/a1adb7e5-2612-42c5-b99f-77fbf3414539" />
 
 # Bill Of Material #  
