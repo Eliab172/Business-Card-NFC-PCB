@@ -7,20 +7,20 @@ There are some Easter eggs all around but it is mostly connected to Silver Chari
 
 
 # Schematic # 
-<img width="682" height="395" alt="Screenshot 2026-12-04 9 25 12 AM" src="https://github.com/user-attachments/assets/9e67a889-c073-4d5d-bfa4-22b544ff5648" />
+<img width="810" height="496" alt="Screenshot 2026-12-22 7 53 01 AM" src="https://github.com/user-attachments/assets/ba4fa48c-bd99-431e-aa51-b70de4bf4798" />
 
 # PCB Design 
-<img width="1174" height="651" alt="Screenshot 2026-12-06 3 21 24 PM" src="https://github.com/user-attachments/assets/be182c57-5e69-45e0-8b87-76221970eb96" />
+<img width="852" height="478" alt="Screenshot 2026-12-22 7 53 23 AM" src="https://github.com/user-attachments/assets/3c5e660b-c6b3-428f-b4e2-6bc49e747a3e" />
 
 # PCB 3DImage #
 
 Front:
 
-#<img width="1174" height="651" alt="Screenshot 2026-12-06 3 20 45 PM" src="https://github.com/user-attachments/assets/ba448ca1-2265-4e23-b6b8-bdb8bb82f3eb" /> 
+<img width="819" height="537" alt="Screenshot 2026-12-22 7 54 12 AM" src="https://github.com/user-attachments/assets/66366fdf-e5d5-46b5-8435-fd80dbca246f" />
 
 Back:
 
-<img width="1174" height="651" alt="Screenshot 2026-12-06 3 21 08 PM" src="https://github.com/user-attachments/assets/a1adb7e5-2612-42c5-b99f-77fbf3414539" />
+<img width="884" height="521" alt="Screenshot 2026-12-22 7 55 06 AM" src="https://github.com/user-attachments/assets/e6d18b52-fc9c-4a8c-bc5b-08e3c769ad13" />
 
 # Bill Of Material #  
 
