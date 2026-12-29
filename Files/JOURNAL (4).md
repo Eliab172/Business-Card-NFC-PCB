@@ -1,9 +1,9 @@
 ---
-title: "Pcb Business Card "
-github: "https://github.com/Eliab172/Business-Card-NFC-PCB"
-description: "This is a small project for hack club  that is a PCB Business Card!"
-created_at: "2026-12-02"
-total_time: "9h"
+Title: "Pcb Business Card "
+Github: "https://github.com/Eliab172/Business-Card-NFC-PCB"
+Description: "This is a small project for hack club  that is a PCB Business Card!"
+Created_at: "2026-12-02"
+Total_time: "9h"
 ---
 
 # December 2, 2026: Created Schematic and PCB Design
