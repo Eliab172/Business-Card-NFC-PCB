@@ -33,6 +33,12 @@ Back:
 |NT3H2111W0FHKH|XQFN-8_L1.6-W1.6-P0.50-BL_NT3H2111W0FHKH|1|NT3H2111W0FHKH|NT3H2111W0FHKH|NXP(恩智浦)|LCSC|C710403|0.561|
 
 
+# SET UP #
+
+Go to your App Store on any device and app NFC Tools, to flash the data into the NFC chip first place your NFC on your device,next go to the top of the app where it says "Write".
+Finally go to add a record and add anything from text, URLs, phone numbers, and more! 
+<img width="425" height="358" alt="Screenshot 2026-12-29 11 44 47 AM" src="https://github.com/user-attachments/assets/643f0a8e-77b9-42ae-9d5a-8a024d76110b" />
+
 
 
 
